@@ -8,7 +8,7 @@ This activity integrates everything you've learned:
 
 Your robot will explore the warehouse and build an occupancy grid map in real-time.
 
-Course: Introduction to Robotics for AI and Data Science
+Course: Intelligent Mobile Robots
 Week 4: Distance Sensing and Occupancy Grid Mapping
 """
 

@@ -1,6 +1,6 @@
 # Lab 6: Path Tracking & Control
 ### Block 4 — Follow the Path
-**Introduction to Robotics for AI & Data Science**
+**Intelligent Mobile Robots**
 *Dr. Akram Fatayer · Al-Zaytoonah University of Jordan*
 
 ---

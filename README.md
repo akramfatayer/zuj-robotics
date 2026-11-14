@@ -1,4 +1,4 @@
-# zuj-robotics — Introduction to Robotics for AI and Data Science
+# zuj-robotics — Intelligent Mobile Robots
 
 **Course Code:** 0135343  
 **University:** Al-Zaytoonah University of Jordan  
@@ -9,7 +9,7 @@
 
 ## About
 
-This repository contains all course materials for "Introduction to Robotics for AI and Data Science" (0135343). The course takes a data-first, project-based approach where students progressively build a fully autonomous warehouse robot using Python and PyBullet simulation.
+This repository contains all course materials for "Intelligent Mobile Robots" (0135343). The course takes a data-first, project-based approach where students progressively build a fully autonomous warehouse robot using Python and PyBullet simulation.
 
 ## Repository Structure
 

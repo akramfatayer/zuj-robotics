@@ -1,6 +1,6 @@
 # Assessments & Study Materials
 
-**Course:** Introduction to Robotics for AI and Data Science (0135343)  
+**Course:** Intelligent Mobile Robots (0135343)  
 **Instructor:** Dr. Akram Fatayer · [a.fatayer@zuj.edu.jo](mailto:a.fatayer@zuj.edu.jo) · [LinkedIn](https://www.linkedin.com/in/akram-fatayer/)
 
 ---

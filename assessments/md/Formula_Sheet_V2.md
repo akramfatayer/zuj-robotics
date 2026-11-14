@@ -4,12 +4,12 @@ title: "Formula Sheet"
 
 # Formula Sheet
 
-**Course:** Introduction to Robotics for AI and Data Science (0135343)  
+**Course:** Intelligent Mobile Robots (0135343)  
 **Instructor:** Dr. Akram Fatayer · [a.fatayer@zuj.edu.jo](mailto:a.fatayer@zuj.edu.jo)
 
 ---
 
-**Introduction to Robotics — Formula Sheet**
+**Intelligent Mobile Robots — Formula Sheet**
 
 *This sheet is provided during the final exam. No other materials are permitted.*
 

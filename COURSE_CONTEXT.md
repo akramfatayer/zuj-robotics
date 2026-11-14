@@ -4,7 +4,7 @@
 
 ## Snapshot
 
-- **Course:** Intelligent Mobile Robots / Introduction to Robotics for AI and Data Science (0135343)
+- **Course:** Intelligent Mobile Robots (0135343), formerly titled Intelligent Mobile Robots
 - **Version:** v2 (semester 20252)
 - **Status:** stable (materials complete, migrating to hub)
 - **Last meaningful update:** 2026-06-17
@@ -48,6 +48,7 @@ Migrating existing Moodle materials to the `zuj-robotics` GitHub repository and 
 - (2026-10-27) — The gated reset and the fusion are taught on one scenario everywhere: a 60 m straight aisle, odometry over-reading by 0.1 m/s (≈ 6 m drift), GPS σ = 3 m at 1 Hz, errors averaged over 20 runs. Lecture 2 slides 7–12, module 2 sections 3 and 7, and Lab 3 Activity 3 share it (odometry ≈ 3.5 m, GPS ≈ 3 m, any gate ≈ 3 m, Kalman ≈ 1 m with K settling at 0.17). Activity 3 was rewritten: PyBullet now runs 24 physics steps per 0.1 s step (the old version ran one 1/240 s step, so the robot barely moved), and it compares odometry, GPS, the gated reset and the Kalman filter with odometry in predict.
 - (2026-10-27) — Lab 3 Activity 2 rebuilt to follow module 2 section 5: state [x, y], odometry displacement as u (F = B = I), GPS (H = I) or a wall sensor (H = [1, 0]). Part A prints the lecture's 2D example matrix by matrix; Part B runs it on R2D2 driving an L-shaped path whose first leg is along [1, 0.5], with Q stretched along the direction of travel. The GUI turns off on Colab. `check_my_lab.py` references removed from Labs 1 and 3 (neither lab ships one; Lab 6 does and keeps it).
 - (2026-10-26) — Planned: a new Lecture 3, Motion Models (velocity and odometry models, the banana-shaped uncertainty, the EKF idea), with its own lab; mapping, planning and control move to Lectures 4–6. Not built yet. Lab numbers stay as they are until then.
+- (2026-11-14) — Course name everywhere is now the formal one, Intelligent Mobile Robots (0135343); the week 1 lecture keeps its title, Introduction to Robotics. Interactive module 3, "Map the Warehouse", added on the course site for Lecture 3 + Lab 4. It uses Lab 4's numbers (log-odds +0.85/−0.4, clamp ±5, free < 0.4, occupied > 0.6, 0.1 m cells on a 12 m grid); Lecture 3's slides use +1/−1, ±10 and 0.3/0.7 as their example, which the module mentions.
 
 ## Conventions
 

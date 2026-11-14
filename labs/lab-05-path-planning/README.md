@@ -1,6 +1,6 @@
 # Lab 5: Path Planning & Navigation
 ### Block 3 — Know Where You're Going
-**Introduction to Robotics for AI & Data Science**
+**Intelligent Mobile Robots**
 *Dr. Akram Fatayer · Al-Zaytoonah University of Jordan*
 
 ---

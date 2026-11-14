@@ -4,14 +4,14 @@ title: "Course Summary"
 
 # Course Summary
 
-**Course:** Introduction to Robotics for AI and Data Science (0135343)  
+**Course:** Intelligent Mobile Robots (0135343)  
 **Instructor:** Dr. Akram Fatayer · [a.fatayer@zuj.edu.jo](mailto:a.fatayer@zuj.edu.jo)
 
 ---
 
-**Introduction to Robotics — Course Summary**
+**Intelligent Mobile Robots — Course Summary**
 
-**Course: Introduction to Robotics for AI & Data Science**
+**Course: Intelligent Mobile Robots**
 
 Instructor: Dr. Akram Fatayer
 

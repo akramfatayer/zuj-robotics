@@ -4,7 +4,7 @@ Warehouse Environment for Autonomous Robot Project
 This module provides a simulated warehouse environment for the course project.
 Students will extend this base environment throughout the semester.
 
-Course: Introduction to Robotics for AI and Data Science
+Course: Intelligent Mobile Robots
 Institution: Al-Zaytoonah University of Jordan
 """
 

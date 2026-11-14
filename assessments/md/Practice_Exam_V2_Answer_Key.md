@@ -4,14 +4,14 @@ title: "Practice Exam Answer Key"
 
 # Practice Exam Answer Key
 
-**Course:** Introduction to Robotics for AI and Data Science (0135343)  
+**Course:** Intelligent Mobile Robots (0135343)  
 **Instructor:** Dr. Akram Fatayer · [a.fatayer@zuj.edu.jo](mailto:a.fatayer@zuj.edu.jo)
 
 ---
 
 **PRACTICE Final Exam — Answer Key**
 
-*Introduction to Robotics for AI & Data Science*
+*Intelligent Mobile Robots*
 
 *For instructor use and student self-study.*
 

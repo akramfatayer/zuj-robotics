@@ -4,14 +4,14 @@ title: "Practice Exam"
 
 # Practice Exam
 
-**Course:** Introduction to Robotics for AI and Data Science (0135343)  
+**Course:** Intelligent Mobile Robots (0135343)  
 **Instructor:** Dr. Akram Fatayer · [a.fatayer@zuj.edu.jo](mailto:a.fatayer@zuj.edu.jo)
 
 ---
 
-**Introduction to Robotics — PRACTICE Final Exam**
+**Intelligent Mobile Robots — PRACTICE Final Exam**
 
-Course: Introduction to Robotics for AI & Data Science  |  Code: 0142351
+Course: Intelligent Mobile Robots  |  Code: 0142351
 
 Instructor: Dr. Akram Fatayer  |  Duration: 2 hours  |  Total: 40 points
 
