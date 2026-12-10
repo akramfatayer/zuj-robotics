@@ -46,3 +46,6 @@ site/
 # Lab PC package (built by conda-pack, see lab-pc/README.md)
 lab-pc/*.tar.gz
 lab-pc/check_env.py
+
+# Instructor-only material (answer keys, solutions, Moodle texts) stays on the instructor's machine
+instructor/
