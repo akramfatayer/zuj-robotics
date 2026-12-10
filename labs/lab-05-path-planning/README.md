@@ -68,19 +68,21 @@ screenshot in that case).
 ## Lab Activities
 
 ### Activity 1 — A\* Grid Search `activity1_astar.py`
-**Type:** Implementation (coding required)
+**Type:** Read, run and experiment
 **Time:** ~45 minutes
 
-Implement the core A\* algorithm on a 2-D occupancy grid representing a
-warehouse floor. Your robot must find the shortest collision-free path from a
-start cell to a goal cell.
+The core A\* algorithm on a 2-D occupancy grid representing a warehouse floor.
+It finds the shortest collision-free path from a start cell to a goal cell.
+Read the two functions below until you can explain every line, then run the
+file. The assignment asks you to change the heuristic and test A\* on a second map.
 
-**Your tasks — complete the two functions marked `TODO`:**
-
-| Function | What to implement |
+| Function | What it does |
 |---|---|
 | `heuristic(a, b)` | Manhattan distance between two grid cells |
 | `a_star_search(grid, start, goal)` | Full A\* loop: open set, g/h/f scores, path reconstruction |
+
+> The script prints the number of **cells** on the path as "steps". The path
+> length in moves is one less.
 
 **Key concepts to apply:**
 - `f(n) = g(n) + h(n)` — total estimated cost
@@ -120,6 +122,25 @@ Your written answers are part of the submission.
 
 ---
 
+### Activity 2b — A\* and RRT on the Same Map `activity2b_compare.py`
+**Type:** Implementation (two short TODOs)
+**Time:** ~25 minutes
+
+Run A\* and RRT on Activity 1's map and compare path length, the work each
+planner does and run time.
+
+| TODO | What to write |
+|---|---|
+| 1 — `grid_collision(q)` | Turn the point (x, y) into its cell (x is the column, y the row) and report a collision outside the grid or in an obstacle cell |
+| 2 — `len_a`, `len_r` | A\*'s path length in moves; RRT's as the sum of its straight segments |
+
+The script checks TODO 1 before planning and names the usual mistakes. Change
+`activity2_rrt.SEED` for each run.
+
+**Expected output:** both paths on the map, saved as `compare_seed<SEED>.png`.
+
+---
+
 ### Activity 3 — PyBullet Warehouse Visualization `activity3_warehouse.py`
 **Type:** Demonstration (no coding required)
 **Time:** ~20 minutes
@@ -148,24 +169,17 @@ python activity3_warehouse.py
 ```
 
 Take a screenshot of the PyBullet window showing the full warehouse and path.
-The summary plot is saved automatically as `activity3_output.png`.
+When you close the window, the summary plot is saved as `activity3_output.png`.
+In Colab there is no PyBullet window: the notebook shows the summary plot instead.
 
 ---
 
 ## Submission Requirements
 
-Submit the following **three items** via the course portal:
-
-| # | Item | Filename |
-|---|---|---|
-| 1 | Completed A\* script | `activity1_astar.py` |
-| 2 | PyBullet screenshot | `warehouse_screenshot.png` |
-| 3 | Reflection answers (Q1–Q3 from Activities 2 & 3) | `reflections.txt` |
-
-**Code quality:** Your `activity1_astar.py` must be thoroughly commented —
-explain *why* each step works, not just *what* it does.
-
-**Deadline:** As posted on the course portal.
+This lab is **Lab Experiment 5** (5 marks). The tasks, the files to submit
+(one zip, `Lab5_<StudentID>.zip`) and the marking are in the Lab Experiment 5
+assignment on Moodle. Submit by the start of the next lab session; late work
+loses 10% per day for up to three days.
 
 ---
 
@@ -195,8 +209,9 @@ HYBRID ARCH.     Layer 1 — Global Planner (A*)       runs once   ← THIS LAB
 ```
 Lab5_PathPlanning/
 ├── README.md                  ← this file
-├── activity1_astar.py         ← IMPLEMENT THIS
+├── activity1_astar.py         ← read, run, change the heuristic
 ├── activity2_rrt.py           ← run and observe
+├── activity2b_compare.py      ← complete the two TODOs
 └── activity3_warehouse.py     ← run and screenshot
 ```
 
@@ -213,6 +228,7 @@ Run this lab online with one click, or download the Python files to run locally:
 |------|-------------|
 | [`activity1_astar.py`](https://github.com/akramfatayer/zuj-robotics/raw/main/labs/lab-05-path-planning/activity1_astar.py) | Activity 1 — A* search on a grid |
 | [`activity2_rrt.py`](https://github.com/akramfatayer/zuj-robotics/raw/main/labs/lab-05-path-planning/activity2_rrt.py) | Activity 2 — RRT in continuous space |
+| [`activity2b_compare.py`](https://github.com/akramfatayer/zuj-robotics/raw/main/labs/lab-05-path-planning/activity2b_compare.py) | Activity 2b — A* and RRT on the same map |
 | [`activity3_warehouse.py`](https://github.com/akramfatayer/zuj-robotics/raw/main/labs/lab-05-path-planning/activity3_warehouse.py) | Activity 3 — Plan a path through the warehouse |
 
 > **Download everything at once:** [Download full repository as ZIP](https://github.com/akramfatayer/zuj-robotics/archive/refs/heads/main.zip) — extract and navigate to `zuj-robotics-main/labs/lab-05-path-planning/`

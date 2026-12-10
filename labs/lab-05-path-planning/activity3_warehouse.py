@@ -103,6 +103,7 @@ def run_global_planner(grid, start_cell, goal_cell):
 
     if path is None:
         print("[A*] ERROR: No path found — check start/goal are in C_free.")
+        print(f"[A*] Explored:    {len(explored)} / {grid.size} cells before giving up")
         return None, explored
 
     waypoints = [list(cell_to_world(r, c)) for (r, c) in path]
@@ -513,10 +514,13 @@ def main():
         while p.isConnected():
             p.stepSimulation()
             time.sleep(1.0 / 60.0)
-    except Exception:
-        pass
+    except (Exception, KeyboardInterrupt):
+        pass  # the window was closed, or Ctrl+C was pressed
 
-    p.disconnect()
+    # Closing the window already ends the connection, and disconnecting again
+    # would stop the script before it saves the summary plot
+    if p.isConnected():
+        p.disconnect()
     print("[SIM] PyBullet closed.")
 
     # ── Save matplotlib summary ───────────────────────────────────────────
